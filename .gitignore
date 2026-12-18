@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+.env
+*.eml
+runs/
+users.csv
+manifest.json
+backup_*.json
+results_*.jsonl
+verification_*.jsonl
+verification_*.json
+signature.html
+*.before_diagnostics
